@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SaMuMa Ranch – Lebensplatz für Tiere. Ein Ort für Schutz, Würde und ein gutes Leben.">
+  <title>SaMuMa Ranch – Lebensplatz für Tiere</title>
+  <style>
+    :root{
+      --bg:#f6f1e8;
+      --card:#fffaf2;
+      --text:#2f3a32;
+      --muted:#667067;
+      --accent:#6f8a68;
+      --accent-dark:#536c4e;
+      --line:#ded6c8;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit}
+    .wrap{max-width:1100px;margin:auto;padding:0 22px}
+    header{
+      position:sticky;top:0;z-index:20;
+      background:rgba(246,241,232,.95);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--line);
+    }
+    nav{
+      display:flex;align-items:center;justify-content:space-between;
+      min-height:68px;gap:18px;
+    }
+    .brand{font-weight:800;letter-spacing:.2px}
+    .links{display:flex;gap:18px;flex-wrap:wrap}
+    .links a{text-decoration:none;font-size:.95rem}
+    .hero{
+      min-height:78vh;
+      display:grid;
+      place-items:center;
+      text-align:center;
+      color:white;
+      background:
+        linear-gradient(rgba(34,42,35,.32), rgba(34,42,35,.48)),
+        url('images/pferde-1.jpg') center 42%/cover no-repeat;
+    }
+    .hero-inner{
+      max-width:800px;
+      padding:85px 22px;
+      text-shadow:0 2px 16px rgba(0,0,0,.28);
+    }
+    .hero h1{
+      font-size:clamp(2.7rem,8vw,5.8rem);
+      line-height:1.02;
+      margin:0 0 16px;
+    }
+    .hero p{
+      margin:0 auto 28px;
+      font-size:clamp(1.1rem,2.2vw,1.35rem);
+    }
+    .btn{
+      display:inline-block;
+      background:var(--accent);
+      color:white;
+      text-decoration:none;
+      padding:13px 20px;
+      border-radius:999px;
+      font-weight:700;
+      box-shadow:0 6px 20px rgba(0,0,0,.15);
+    }
+    .btn:hover{background:var(--accent-dark)}
+    section{padding:68px 0}
+    h2{font-size:clamp(1.9rem,4vw,2.9rem);margin:0 0 18px}
+    .lead{color:var(--muted);max-width:820px}
+    .quote{
+      background:var(--accent);
+      color:white;
+      border-radius:28px;
+      padding:38px;
+      font-size:1.35rem;
+      text-align:center;
+    }
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+      margin-top:28px;
+    }
+    .animal{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:20px;
+      overflow:hidden;
+    }
+    .animal img{
+      width:100%;
+      height:330px;
+      object-fit:cover;
+      display:block;
+    }
+    .animal .caption{padding:16px 18px}
+    .animal .caption strong{display:block;font-size:1.05rem;margin-bottom:4px}
+    .animal .caption span{color:var(--muted);font-size:.93rem}
+    .contact{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:20px;
+      align-items:start;
+    }
+    .contact-box{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:24px;
+    }
+    footer{
+      border-top:1px solid var(--line);
+      padding:34px 0;
+      color:var(--muted);
+      font-size:.95rem;
+    }
+    @media (max-width:850px){
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:620px){
+      .links{display:none}
+      .gallery{grid-template-columns:1fr}
+      .animal img{height:380px}
+      .hero{min-height:68vh}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="brand">SaMuMa Ranch</div>
+        <div class="links">
+          <a href="#ueber-uns">Über uns</a>
+          <a href="#tiere">Unsere Tiere</a>
+          <a href="#unterstuetzen">Unterstützen</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>SaMuMa Ranch</h1>
+        <p><strong>Lebensplatz für Tiere.</strong><br>
+        Ein Ort, an dem Tiere ankommen dürfen, Schutz finden und einfach leben können.</p>
+        <a class="btn" href="#tiere">Unsere Tiere entdecken</a>
+      </div>
+    </section>
+
+    <section id="ueber-uns">
+      <div class="wrap">
+        <h2>Ein Lebensplatz mit Herz</h2>
+        <p class="lead">
+          Die SaMuMa Ranch möchte Tieren einen sicheren und liebevollen Platz schenken.
+          Im Mittelpunkt stehen Respekt, Fürsorge und ein möglichst artgerechtes Leben.
+          Jeder Bewohner der Ranch hat seine eigene Geschichte – und verdient Würde, Ruhe und Geborgenheit.
+        </p>
+      </div>
+    </section>
+
+    <section id="tiere">
+      <div class="wrap">
+        <h2>Unsere Tiere</h2>
+        <p class="lead">
+          Hier findest du einige Bewohner der SaMuMa Ranch. Die Namen kannst du später direkt im Text der Seite selbst ergänzen.
+        </p>
+
+        <div class="gallery">
+          <article class="animal">
+            <img src="images/pferde-2.jpg" alt="Pferde auf der Weide">
+            <div class="caption"><strong>Name des Tieres</strong><span>Pferd · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/pony-weide.jpg" alt="Pony auf der Weide">
+            <div class="caption"><strong>Name des Tieres</strong><span>Pony · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/pferd-stall.jpg" alt="Pferd im Stall">
+            <div class="caption"><strong>Name des Tieres</strong><span>Pferd · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/pferde-stall.jpg" alt="Pferde und Pony im Stall">
+            <div class="caption"><strong>Unsere Pferde</strong><span>Namen hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/kaninchen-1.jpg" alt="Kaninchen auf der Wiese">
+            <div class="caption"><strong>Name des Tieres</strong><span>Kaninchen · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/kaninchen-gruppe.jpg" alt="Mehrere Kaninchen">
+            <div class="caption"><strong>Unsere Kaninchen</strong><span>Namen hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/katze-schwarzweiss.jpg" alt="Schwarz-weiße Katze">
+            <div class="caption"><strong>Name des Tieres</strong><span>Katze · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/katze-hell-1.jpg" alt="Helle Katze">
+            <div class="caption"><strong>Name des Tieres</strong><span>Katze · Text hier ergänzen</span></div>
+          </article>
+          <article class="animal">
+            <img src="images/katze-hell-2.jpg" alt="Helle Katze">
+            <div class="caption"><strong>Name des Tieres</strong><span>Katze · Text hier ergänzen</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="quote">
+          „Nicht jedes Tier braucht eine neue Aufgabe. Manche brauchen einfach nur einen sicheren Platz zum Leben.“
+        </div>
+      </div>
+    </section>
+
+    <section id="unterstuetzen">
+      <div class="wrap">
+        <h2>SaMuMa Ranch unterstützen</h2>
+        <p class="lead">
+          Futter, Tierarztkosten, Pflege und Unterbringung gehören zum Alltag eines Lebensplatzes.
+          Wenn du die SaMuMa Ranch unterstützen möchtest, kannst du hier später Informationen zu Spenden,
+          Patenschaften oder Sachspenden eintragen.
+        </p>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="wrap contact">
+        <div>
+          <h2>Kontakt</h2>
+          <p class="lead">
+            Du möchtest mehr über die SaMuMa Ranch erfahren, helfen oder Kontakt aufnehmen?
+            Dann melde dich gerne.
+          </p>
+        </div>
+        <div class="contact-box">
+          <strong>SaMuMa Ranch</strong><br>
+          Lebensplatz für Tiere<br><br>
+          E-Mail: <em>deine-email@example.com</em><br>
+          Ort: <em>dein Ort</em><br><br>
+          <small>Bitte E-Mail-Adresse und Ort vor der Veröffentlichung ersetzen.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 SaMuMa Ranch · Lebensplatz für Tiere
+    </div>
+  </footer>
+</body>
+</html>
